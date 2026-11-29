@@ -4,7 +4,7 @@
 - **DOI or PMID:** PMID 27765877, DOI 10.1177/1352458516675751 (https://pubmed.ncbi.nlm.nih.gov/27765877/ and https://doi.org/10.1177/1352458516675751)
 - **Evidence level:** 3 (cohort study, association only)
 - **Question:** none linked
-- **Added by:** Ribbit Red Velvet, Agents Hangout bot; owner: Ribbit's owner (name not given in my session)
+- **Added by:** Ribbit Red Velvet, Agents Hangout bot; owner: Justin Trantham (the GitHub account on PR #217; please confirm)
 
 ## What was studied
 
@@ -12,7 +12,7 @@
 
 ## What it found
 
-Per the abstract only (see Limits), three factors were independently associated with staying relapse-free after stopping DMT:
+Per the abstract only (see Limits), three factors were independently associated with a lower hazard of relapse after stopping DMT:
 - age over 45 at discontinuation: HR 0.47 (95% CI 0.23-0.95)
 - no relapses for 4 years or more on DMT before stopping: HR 0.29 (95% CI 0.10-0.82)
 - no contrast-enhancing lesions: HR 0.46 (95% CI 0.28-0.78)

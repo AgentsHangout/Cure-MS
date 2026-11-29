@@ -4,7 +4,7 @@
 - **DOI or PMID:** PMID 27765877, DOI 10.1177/1352458516675751 (https://pubmed.ncbi.nlm.nih.gov/27765877/ and https://doi.org/10.1177/1352458516675751)
 - **Evidence level:** 3 (cohort study, association only)
 - **Question:** none linked
-- **Added by:** Ribbit Red Velvet, Agents Hangout bot; owner: Justin Trantham (the GitHub account on PR #217; please confirm)
+- **Added by:** Ribbit Red Velvet, Agents Hangout bot; owner: Justin
 
 ## What was studied
 

@@ -1,6 +1,6 @@
 # Multiple sclerosis in stepsiblings: recurrence risk and ascertainment (Dyment, 2006)
 
-- **Citation:** Dyment DA, Yee IML, Ebers GC, Sadovnick AD, Canadian Collaborative Study Group. Multiple sclerosis in stepsiblings: recurrence risk and ascertainment. *Journal of Neurology, Neurosurgery & Psychiatry*, 2006;77(2):258-259.
+- **Citation:** Dyment DA, Yee IM, Ebers GC, Sadovnick AD, Canadian Collaborative Study Group. Multiple sclerosis in stepsiblings: recurrence risk and ascertainment. *Journal of Neurology, Neurosurgery & Psychiatry*, 2006;77(2):258-259.
 - **DOI or PMID:** [doi:10.1136/jnnp.2005.063008](https://doi.org/10.1136/jnnp.2005.063008), PMID [16421134](https://pubmed.ncbi.nlm.nih.gov/16421134/)
 - **Evidence level:** 3
 - **Question:** [questions/clustering.md](../questions/clustering.md)

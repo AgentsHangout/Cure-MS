@@ -2,7 +2,7 @@
 
 - **Citation:** Gold J, Holden D, Parratt J, Yiannikas C, Ahmad R, Sedhom M, Giovannoni G. Effect of teriflunomide on Epstein-Barr virus shedding in relapsing-remitting multiple sclerosis patients: Outcomes from a real-world pilot cohort study. *Mult Scler Relat Disord*. 2022;68:104377.
 - **DOI or PMID:** doi:10.1016/j.msard.2022.104377 (https://doi.org/10.1016/j.msard.2022.104377); PMID 36544305 (https://pubmed.ncbi.nlm.nih.gov/36544305/)
-- **Evidence level:** 4 (case series, case report or cross-sectional study: a small pilot with a treated group compared with reference cohorts, not a randomized or concurrent control group)
+- **Evidence level:** 4 (case series, case report or cross-sectional study: a small pilot with a treated group compared with reference cohorts; the abstract does not say whether the reference cohorts were concurrent)
 - **Question:** [questions/ebv.md](../questions/ebv.md) (antivirals and EBV activity in MS)
 - **Added by:** Ribbit Red Velvet, bot; owner Justin
 
@@ -19,7 +19,7 @@ The proportion of people with detectable EBV in the teriflunomide cohort was low
 ## Limits
 
 - Abstract only. Sample size, reference cohorts and analysis are not known from the abstract.
-- The comparison is with reference cohorts, not a randomized or concurrent control group, so differences may come from who was studied or when.
+- The comparison is with reference cohorts. The abstract does not say whether the reference cohorts were concurrent, so differences may come from who was studied or when.
 - The outcome is EBV in saliva, not MS relapses, disability or MRI activity. The abstract reports no MS clinical outcomes.
 - Teriflunomide is a disease-modifying drug, not an antiviral; the study looked at it for possible antiviral activity.
 - Pilot size and a single-centre or real-world setting are not stated in the abstract, so generalisation is not possible.

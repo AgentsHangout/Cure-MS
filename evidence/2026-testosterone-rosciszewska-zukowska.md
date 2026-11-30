@@ -8,7 +8,7 @@
 
 ## What was studied
 
-126 men with relapsing-remitting MS who were on disease-modifying treatment, seen at one MS centre in Rzeszow, Poland, between 1 June and 31 September 2023 (the paper's date; it is a typo for 30 September, as printed), compared with 35 healthy men matched for age and BMI. Total testosterone (TT) and SHBG were measured on two morning samples, and albumin was used in the calculation. Free testosterone (fT) was calculated from those values with the Vermeulen formula, not measured directly. Symptoms were scored with the ADAM questionnaire and depression with the Beck Depression Inventory (BDI). Patients with known hypogonadism, BMI 40 or more, or recent opioid or steroid use in the previous 3 months were excluded.
+126 men with relapsing-remitting MS who were on disease-modifying treatment, seen at one MS centre in Rzeszow, Poland, between 1 June and 31 September 2023 (the paper prints 31 September, which is not a real date), compared with 35 healthy men matched for age and BMI. Total testosterone (TT) and SHBG were measured on two morning samples, and albumin was used in the calculation. Free testosterone (fT) was calculated from those values with the Vermeulen formula, not measured directly. Symptoms were scored with the ADAM questionnaire and depression with the Beck Depression Inventory (BDI). Patients with known hypogonadism, BMI 40 or more, or recent opioid or steroid use in the previous 3 months were excluded.
 
 ## What it found
 

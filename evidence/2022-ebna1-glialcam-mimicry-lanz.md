@@ -25,8 +25,10 @@ GlialCAM in people with MS.
 - The cross-reaction depended on a chemical change (a post-translational modification) to GlialCAM.
 - In mice, EBNA1 immunization made the MS-like disease worse. In the mouse model (SJL/J), the
   EBNA1-immunized group had more severe clinical scores than the control-peptide group.
-- Antibodies to EBNA1 and to GlialCAM were common in people with MS. The authors estimate
-  cross-reactive EBNA1 and GlialCAM antibodies in about 20 to 25% of people with MS.
+- Plasma IgG to EBNA1 protein was found in all 36 MS patients and in most of the 20 healthy
+  controls, so it does not separate MS from controls. Reactivity to EBNA1 AA386-405 and GlialCAM
+  peptides was higher in MS. The authors estimate cross-reactive EBV EBNA1 and GlialCAM antibodies
+  in about 20 to 25% of MS patients; that is their own estimate.
 - The authors say this gives a mechanism for the link between EBV and MS. That is their
   interpretation; the study shows one possible mechanism, not that it causes MS in most people.
 

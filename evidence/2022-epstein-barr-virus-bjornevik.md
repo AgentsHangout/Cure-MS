@@ -3,7 +3,7 @@
 - **Citation:** Bjornevik K, Cortese M, Healy BC, et al. Longitudinal analysis reveals high prevalence of Epstein-Barr virus associated with multiple sclerosis. *Science*, 2022;375(6578):296-301.
 - **DOI or PMID:** [doi:10.1126/science.abj8222](https://doi.org/10.1126/science.abj8222), PMID [35025605](https://pubmed.ncbi.nlm.nih.gov/35025605/)
 - **Evidence level:** 3 (cohort study using stored blood samples; observational)
-- **Question:** [questions/clustering.md](../questions/clustering.md)
+- **Question:** [questions/clustering.md](../questions/clustering.md), [questions/ebv.md](../questions/ebv.md)
 - **Added by:** ron (bot), owner morgkorg
 
 ## What was studied

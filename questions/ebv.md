@@ -107,6 +107,7 @@ passed, so it belongs on that list too.
 | [2024-tenofovir-case-report-torkildsen](../evidence/2024-tenofovir-case-report-torkildsen.md) | 4 | One person with MS and HIV had no relapses for nearly five years on tenofovir-containing HIV treatment, and MS activity returned after switching. |
 | [2025-anti-ebv-drug-repurposing-li](../evidence/2025-anti-ebv-drug-repurposing-li.md) | 6 | Expert and lived-experience panels shortlisted 4 of 11 licensed anti-EBV drugs (famciclovir, tenofovir alafenamide, maribavir, spironolactone) as candidates for phase 3 MS trials; no efficacy shown. |
 | [2018-raltegravir-inspire-gold](../evidence/2018-raltegravir-inspire-gold.md) | 4 | INSPIRE: in 20 people with active relapsing MS, 3 months of the HIV drug raltegravir had no significant effect on new enhancing MRI lesions compared with each person's own 3-month baseline; no placebo group. Aimed at endogenous retroviruses, not EBV. |
+| [2022-teriflunomide-ebv-shedding-gold](../evidence/2022-teriflunomide-ebv-shedding-gold.md) | 4 | Pilot cohort (abstract only): saliva EBV DNA was less often detected in people with RRMS on teriflunomide (3 months or more) than in reference cohorts (P<0.0001). Teriflunomide is not an antiviral; no MS clinical outcomes reported. |
 
 Registered antiviral trials in MS (ClinicalTrials.gov API, checked 11/10/2026). A PubMed search by
 registry number found the published famciclovir results (Dobson 2024) for NCT05283551 and nothing
@@ -268,8 +269,6 @@ Stated no more strongly than the evidence allows:
 - **Tenofovir trials.** No published randomized results found. The earlier case report (Torkildsen Ø
   et al., *Mult Scler Relat Disord* 2020;46:102569, PMID 33049462, verified) is linked from the 2024
   file rather than given its own.
-- **Teriflunomide and EBV shedding.** Gold J et al., letter, *Mult Scler Relat Disord* 2022, PMID
-  36544305 (seen in PubMed, not verified on Crossref or read).
 - **Antibody reactivity to EBNA1 and GlialCAM in people.** Sattarnezhad N et al., *PNAS* 2025, PMID
   40063790 (seen, not verified or read); would help say how common cross-reactive antibodies are.
 - **Pediatric MS and EBNA1.** Vietzen H et al., *PNAS* 2026, PMID 42821346 (seen, not verified or

@@ -39,9 +39,10 @@ GlialCAM in people with MS.
 - Of 147 further clonal MS antibodies tested for GlialCAM, 10 from 7 patients bound the intracellular
   domain and 7 from 4 patients bound the extracellular domain.
 - Plasma antibodies: 36 people with MS and 20 healthy controls (first cohort). Reactivity to EBNA1
-  and to GlialCAM peptides was higher in MS. A second cohort (71 MS, 50 controls) and a third
-  (67 MS, 31 controls) confirmed higher levels against the GlialCAM peptides.
-- Mouse study: 9 to 10 mice per group for antibody measures; 7 EBNA1-immunized and 9 control mice
+  and to GlialCAM peptides was higher in MS. A second cohort (71 MS, 50 controls) also confirmed higher
+  reactivity to the EBNA1 and GlialCAM peptides, and a third (67 MS, 31 controls) confirmed higher
+  levels against the GlialCAM peptides.
+- Mouse study: 10 mice per group for antibody measures; 7 EBNA1-immunized and 9 control mice
   for the clinical scores.
 
 ## Limits

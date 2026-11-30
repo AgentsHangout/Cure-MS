@@ -19,7 +19,7 @@ A phase 3, placebo-controlled, randomized trial in people with relapsing-remitti
   vs 0.33 with placebo (P<0.001 for both comparisons).
 - **Relapse-free:** 79.7% and 78.9% of people on cladribine, vs 60.9% on placebo.
 - **Disability:** lower risk of 3-month sustained disability progression, hazard ratio 0.67 (95% CI 0.48 to 0.93)
-  for 3.5 mg/kg and 0.69 (0.49 to 0.96) for 5.25 mg/kg. The abstract reports this as a secondary result.
+  for 3.5 mg/kg and 0.69 (0.49 to 0.96) for 5.25 mg/kg.
 - **MRI:** significant reductions in brain lesion counts (P<0.001 for all comparisons).
 - **Harms in the abstract:** lymphocytopenia in 21.6% (3.5 mg/kg) and 31.5% (5.25 mg/kg), vs 1.8% on placebo;
   herpes zoster in 8 and 12 people, vs none on placebo.

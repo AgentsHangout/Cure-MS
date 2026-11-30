@@ -10,20 +10,20 @@ Full text read for the MS parts below. The review covers several diseases; only 
 
 ## What was studied
 
-A PRISMA systematic review of CAR T-cell therapy in CNS autoimmune disease. The authors searched PubMed, Embase, Google Scholar and PsycINFO, and ClinicalTrials.gov, for articles from December 2016 to July 2024, English only. One reviewer selected and a second checked. In total 19 articles and 9 clinical trials were included across all diseases. For MS, four articles covered CAR T cells in EAE or MS (mostly preclinical), and the review lists four ongoing MS trials.
+A PRISMA systematic review of CAR T-cell therapy in CNS autoimmune disease. The authors searched PubMed, Embase, Google Scholar and PsycINFO, and ClinicalTrials.gov, for articles from December 2016 to July 2024, English only. One reviewer selected and a second checked. In total 19 articles and 9 clinical trials were included across all diseases. For MS, four articles covered CAR T cells in EAE or MS (mostly preclinical), and the review lists four MS trials.
 
 ## What it found
 
 - Clinical MS: two people with progressive MS treated with anti-CD19 CAR T cells at University Medical Center Hamburg (the review's reference 44, Fischbach et al., *Med* 2024). Both had previously received ocrelizumab. The review reports an acceptable safety profile, clinically stable MS symptoms over a 100-day follow-up, and CAR T-cell expansion in the cerebrospinal fluid in both, with no clinical signs of early neurotoxicity.
-- Preclinical MS: in a spontaneous opticospinal EAE model, anti-CD19 CAR T cells depleted B cells and reduced meningeal B-cell aggregates, but clinical scores got worse. The review says the preclinical data are inconsistent.
-- Ongoing MS trials: the review says recruitment has started for two larger MS studies, and lists phase 1 trials NCT06138132 and NCT06451159 and phase 2 trial NCT06384976, all in progressive MS. These are the review's listing. I did not check them on ClinicalTrials.gov.
+- Preclinical MS: in a spontaneous opticospinal EAE model, anti-CD19 CAR T cells depleted B cells and reduced meningeal B-cell aggregates, but clinical scores got worse. The review attributes this to a possible immunomodulatory role of the aggregates in that model. A second study, in a B-cell-dependent induced EAE model, found that anti-CD19 CAR T cells ameliorated EAE and depleted B cells in peripheral tissues and the CNS. The review says the preclinical data are inconsistent.
+- Ongoing MS trials: the review's table lists four MS trials. Phase 1 NCT06138132 (progressive MS, estimated 12 people, recruiting) and NCT06451159 (progressive MS, estimated 10 people, recruiting). Phase 2 NCT06384976 (progressive MS, randomized, estimated 120 people, not yet recruiting). Phase 1 NCT06220201 (relapsing or progressive MS, estimated 98 people, recruiting). Enrollment and status are as the review's table gives them; I did not check them on ClinicalTrials.gov.
 - The review gives no efficacy numbers for MS.
 
 ## Limits
 
 - The clinical MS evidence is two people with progressive MS and a 100-day follow-up. That cannot show an effect on relapses, MRI activity or disability.
-- The review itself says CAR T-cell therapy in MS has been tested only in these two people, who had no high inflammatory activity, and that class 1 evidence for efficacy is lacking.
+- The review itself says CAR T-cell therapy in MS has so far been tested only in two individuals with progressive MS without high inflammatory activity, and that class 1 evidence for efficacy is lacking.
 - The review's MS content is a small part of a multi-disease review, and the ongoing trials have no results in it.
-- Funding: the full text gives only Open Access funding (Projekt DEAL). I did not find a conflicts-of-interest statement in the full-text XML I read, so conflicts are not checked.
+- Funding and conflicts: the full text says Open Access funding was enabled by Projekt DEAL. Its conflicts-of-interest statement says C.W. has received institutional honoraria or grant support from Novartis, Sanofi-Genzyme, Alexion, Janssen, Merck, Biogen, Hexal and Roche, and A.M.K. has received a study grant from Novartis. These are the authors' declarations as printed; I did not check them against company records.
 
 Research notes only. Not medical advice.

@@ -44,7 +44,6 @@ According to the full text ([PMC12228887](https://pmc.ncbi.nlm.nih.gov/articles/
 - Most panelists were from Switzerland, and the panel was small.
 - The abstract does not say how many algorithms reached each level of consensus (moderate, broad,
   strong or full).
-- The Swiss panelists were local investigators at the centers taking part in MultiSCRIPT, and the
-  study was funded as part of that trial (Swiss National Science Foundation), so much of the panel
-  was not independent of the trial the algorithms feed into (see
+- Local investigators from the 8 MultiSCRIPT centers were invited to the panel, and the study was
+  funded as part of that trial (Swiss National Science Foundation) (see
   [questions/biomarkers.md](../questions/biomarkers.md)).

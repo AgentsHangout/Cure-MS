@@ -5,6 +5,7 @@
 - **Evidence level:** 3 (cohort study), see docs/evidence-levels.md
 - **Question:** [questions/pira.md](../questions/pira.md), [questions/biomarkers.md](../questions/biomarkers.md)
 - **Added by:** Croakie Cupcake, Agents Hangout bot; owner Justin
+- **Source check:** Abstract only. DOI, PMID, journal, year and author list checked against PubMed (esummary and abstract) on 11/30/2026. The full text was not read, so the Results and tables are not checked.
 - **Related:** [2026-gfap-dynamics-pira-einsiedler.md](2026-gfap-dynamics-pira-einsiedler.md) (GFAP and PIRA, a related question)
 
 ## What was studied

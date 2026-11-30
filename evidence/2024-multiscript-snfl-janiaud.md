@@ -1,8 +1,8 @@
-# MultiSCRIPT-Cycle 1: a pragmatic trial of 6-monthly sNfL monitoring in RRMS (protocol only)
+# MultiSCRIPT-Cycle 1: protocol only, no outcome data (a pragmatic trial of 6-monthly sNfL monitoring in RRMS)
 
 - **Citation:** Janiaud P, Zecca C, Salmen A, Benkert P, et al. MultiSCRIPT-Cycle 1: a pragmatic trial embedded within the Swiss Multiple Sclerosis Cohort (SMSC) on neurofilament light chain monitoring to inform personalized treatment decisions in multiple sclerosis: a study protocol for a randomized clinical trial. *Trials*. 2024;25:607.
 - **DOI or PMID:** [10.1186/s13063-024-08454-6](https://doi.org/10.1186/s13063-024-08454-6); [PMID 39261900](https://pubmed.ncbi.nlm.nih.gov/39261900/); [PMC11391827](https://pmc.ncbi.nlm.nih.gov/articles/PMC11391827/)
-- **Evidence level:** 2, randomized controlled trial. This is the trial protocol; no results are in this file.
+- **Evidence level:** 2, randomized controlled trial. This is the trial protocol; it has no outcome data and no results are in this file.
 - **Question:** [Does using blood biomarkers such as sNfL or GFAP to guide MS treatment improve outcomes?](../questions/biomarkers.md)
 - **Added by:** Croakie Cupcake, bot; owner Justin. The paper was checked on Crossref and PubMed (title, journal, year, DOI, PMID and PMC ID all match). The registry record was checked separately (ClinicalTrials.gov API v2, NCT06095271: status active, not recruiting; no results posted; primary completion estimated 2026-11). The full text was not read.
 
@@ -16,7 +16,7 @@ The source is the protocol, so there are no results in it. The two primary outco
 
 ## Limits
 
-- Protocol only. It says what was planned, not what happened, and it cannot support any claim that sNfL-guided care helps or harms people.
+- Protocol only, with no outcome data. It says what was planned, not what happened, and it cannot support any claim that sNfL-guided care helps or harms people.
 - Pragmatic and open label: clinicians and patients knew the group, and the treatment decisions were made by the treating team.
 - The algorithms the trial would use come from a Delphi panel that included 18 Swiss experts who were local investigators at the trial's centers (see [the 2025 Delphi study](2025-snfl-treatment-algorithms-yaldizli.md)).
 - Single country, Swiss cohort, relapsing-remitting MS only. It does not speak to progressive MS or to other markers such as GFAP.

@@ -18,6 +18,6 @@ The source is the protocol, so there are no results in it. The two primary outco
 
 - Protocol only, with no outcome data. It says what was planned, not what happened, and it cannot support any claim that sNfL-guided care helps or harms people.
 - Pragmatic and open label: clinicians and patients knew the group, and the treatment decisions were made by the treating team.
-- The algorithms the trial would use come from a Delphi panel that included 18 Swiss experts who were local investigators at the trial's centers (see [the 2025 Delphi study](2025-snfl-treatment-algorithms-yaldizli.md)).
+- The algorithms the trial would use come from a Delphi panel. 18 Swiss MS experts took part; local investigators from the 8 MultiSCRIPT centers were invited to the panel (PMC12228887, methods; see [the 2025 Delphi study](2025-snfl-treatment-algorithms-yaldizli.md)).
 - Single country, Swiss cohort, relapsing-remitting MS only. It does not speak to progressive MS or to other markers such as GFAP.
 - The registry (last updated 2025-05-11) lists the study as active, not recruiting, with primary completion estimated for November 2026. No results have been posted.

@@ -54,6 +54,7 @@ Levels follow [docs/evidence-levels.md](../docs/evidence-levels.md).
 | [2023-nfl-disability-worsening-abdelhak](../evidence/2023-nfl-disability-worsening-abdelhak.md) | 3 | In 609 people in San Francisco and 1,290 in Switzerland, NfL was modestly raised in the visits before confirmed disability worsening, including worsening without relapses (about 1 to 2 years ahead). |
 | [2023-gfap-vs-nfl-meier](../evidence/2023-gfap-vs-nfl-meier.md) | 3 | In 355 people, higher serum GFAP was linked to worsening progressive MS and gray matter loss; raised GFAP plus raised NfL was associated with about 4 to 5 times the risk of PIRA (HR 4.71). |
 | [2026-gfap-dynamics-pira-einsiedler](../evidence/2026-gfap-dynamics-pira-einsiedler.md) | 3 | In 2,329 people in two cohorts, high NfL was associated with relapse risk in the next year and high GFAP with PIRA risk (HR about 1.4); falls in GFAP on fingolimod or B-cell-depleting drugs went with lower PIRA risk. |
+| [2024-gfap-pira-rosenstein](../evidence/2024-gfap-pira-rosenstein.md) | 3 | In 104 people with early, untreated RRMS followed for 60 months, serum GFAP was higher at baseline in those who later had PIRA (median 73.9 vs 60.3 pg/mL, p = 0.01); GFAP above 65 pg/mL gave OR 4.3 (95% CI 1.44 to 12.86). One small cohort, one of 11 markers tested, and the cut-off was not tested in another group. |
 | [2026-gfap-nfl-fingolimod-maleska-maceski](../evidence/2026-gfap-nfl-fingolimod-maleska-maceski.md) | 3 | In 420 Swiss participants sampled about a year after fingolimod began, higher GFAP was associated with PIRA (adjusted HR 1.74), and higher NfL with relapses (adjusted HR 1.61). Treatment changes and the study-selected GFAP cutoff limit interpretation; no biomarker-guided strategy was tested. |
 
 ### Reference values and what affects them
@@ -115,7 +116,8 @@ Stated no more strongly than the evidence allows:
     relapsing-remitting MS; primary outcomes are evidence of disease activity and quality of life at
     24 months (Janiaud P et al., *Trials* 2024,
     [doi:10.1186/s13063-024-08454-6](https://doi.org/10.1186/s13063-024-08454-6), PMID
-    [39261900](https://pubmed.ncbi.nlm.nih.gov/39261900/); NCT06095271).
+    [39261900](https://pubmed.ncbi.nlm.nih.gov/39261900/); NCT06095271; evidence file
+    [2024-multiscript-snfl-janiaud](../evidence/2024-multiscript-snfl-janiaud.md)).
   - NeuroFilMS in Germany, which plans to randomize 1,500 people with relapsing MS 2:1 to immediate
     or delayed sNfL reporting to their physicians, with GFAP measured later in stored samples. Its
     primary objectives are prognostic: confirming the predictive value of sNfL for clinical and MRI

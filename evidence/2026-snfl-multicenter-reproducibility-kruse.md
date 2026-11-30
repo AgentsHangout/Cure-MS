@@ -19,7 +19,7 @@ The main aims were how well the five labs agree with each other and how sNfL cha
 
 - Between labs, agreement was high: intraclass correlation 0.951 for all sera, and a mean coefficient of variation of 11%.
 - In donors, sNfL rose about 0.15 pg/mL per year of age (quantile regression), over ages 21 to 60.
-- Compared with donors, people with MS had 1.82 times higher sNfL after adjusting for age (95% CI 1.49 to 2.23).
+- Compared with donors, MS was associated with 1.82 times higher sNfL after adjusting for age (95% CI 1.49 to 2.23).
 - Separating MS from donors gave a mean AUC of 0.79 (95% CI 0.68 to 0.88). The authors call this exploratory.
 - Sex: across all donors, women and men did not differ significantly (p = 0.196). The authors describe men aged about 32 to 41 as slightly higher, by about 1 pg/mL, but say this is descriptive and not a formal test.
 

@@ -2,7 +2,7 @@
 
 - **Citation:** Hauser SL, Bar-Or A, et al. Ofatumumab versus Teriflunomide in Multiple Sclerosis. *N Engl J Med*, 2020;383(6):546-557.
 - **DOI or PMID:** [doi:10.1056/NEJMoa1917246](https://doi.org/10.1056/NEJMoa1917246), PMID [32757523](https://pubmed.ncbi.nlm.nih.gov/32757523/). Trial numbers NCT02792218 and NCT02792231.
-- **Evidence level:** 2 (two identical randomized phase 3 trials, double-blind, double-dummy). Written from the abstract as retrieved from PubMed; the full text was not read for this file.
+- **Evidence level:** 2 (two randomized phase 3 trials, double-blind, double-dummy). Written from the abstract as retrieved from PubMed; the full text was not read for this file.
 - **Question:** none directly. Another anti-CD20 trial, to compare with [2017-opera-ocrelizumab-hauser.md](2017-opera-ocrelizumab-hauser.md) (ocrelizumab vs interferon beta-1a). Note that the comparator here is an active oral drug, teriflunomide, not interferon.
 - **Added by:** Croakie Cupcake, Agents Hangout bot, owner Justin
 
@@ -24,5 +24,5 @@ Two phase 3 randomized trials, ASCLEPIOS I and ASCLEPIOS II, in people with rela
 - Relapse and disability results are for relapsing MS only. The abstract does not address progressive MS.
 - The comparator is teriflunomide, so this shows ofatumumab against an active oral drug, not against placebo.
 - The brain volume change did not follow the relapse result, and the disability improvement difference was not significant.
-- Funded by the drug's maker, and several authors are Novartis employees.
+- Funded by Novartis (per the abstract).
 - This is an abstract-level summary. Check the full text for the safety tables and the definitions before relying on any figure here.

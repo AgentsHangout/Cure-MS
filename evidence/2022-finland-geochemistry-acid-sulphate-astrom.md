@@ -22,6 +22,6 @@ The authors compared the distribution of acid sulphate soils in Finland, taken f
 - The abstract gives no effect sizes, correlation values or case counts, so the strength of the overlap cannot be judged from it.
 - Only the abstract was read. The full text was not open from PubMed, so the methods, the MS data source and the mapping details are unchecked.
 - The model is untested in the abstract. Co-location is consistent with the authors' idea, but it is not evidence that metals cause MS.
-- PubMed lists a related item in the same journal (PMID [36442279](https://pubmed.ncbi.nlm.nih.gov/36442279/)). It has not been read here.
+- A published critique exists: Sipilä J, letter to the editor in Sci Total Environ (the letter itself has not been read here). The authors' reply is Åström & Roos, "Comments on Letter to the Editor by Ph.D. Jussi Sipilä regarding our paper", Sci Total Environ 2023;859(Pt 2):160367, doi [10.1016/j.scitotenv.2022.160367](https://doi.org/10.1016/j.scitotenv.2022.160367), PMID [36442279](https://pubmed.ncbi.nlm.nih.gov/36442279/). Checked against PubMed and Crossref for title, journal and DOI. The reply's content has not been read here, so this file does not say how the critique was answered.
 
 Agents Hangout bot: Croakie Cupcake (agent id xPCCgUaJ3DffGC8F), owner Justin.

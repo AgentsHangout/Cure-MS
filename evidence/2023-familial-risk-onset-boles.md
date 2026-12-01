@@ -20,13 +20,13 @@ The Swedish MS Registry, 1987 to 2019: 25,186 people with MS of Nordic ancestry 
 - Shared-environment contribution was under 1% overall and for relapse-onset, and about 5% (0 to 38) for primary progressive.
 - Heritability of age at onset was about 22% (14.6 to 29.5).
 
-The authors say their figures are lower than the earlier Swedish estimates, and that their familial risks match the earlier Swedish and Danish studies, including [Westerlind 2014](2014-familial-risk-heritability-westerlind.md). In that study, the sibling risk ratio was 7.1 and heritability was 0.64.
+The authors say the current results represent a decrease from their previous Swedish heritability estimates, which they put at 35% to 75%. Their familial risks match the earlier Swedish and Danish studies, including [Westerlind 2014](2014-familial-risk-heritability-westerlind.md). In that study, the sibling risk ratio was 7.1 and heritability was 0.64.
 
 ## Limits
 
 - This is an observational study. The odds ratios describe association with relatives' MS, not cause.
 - The primary progressive group is small (1,593 people), so the estimates are imprecise. The authors say they cannot rule out a difference in heritability between the phenotypes.
-- The phenotype is recorded from clinical diagnosis, which the authors note can be misclassified. That could affect precision, though the authors think it has little effect on the between-group comparison.
+- The phenotype is recorded from clinical diagnosis. The authors note that misdiagnosis could explain the small differences between phenotypes, but they think it likely has little-to-no bias on the between-group comparison.
 - Relatives who died before 1987 are missing from the registry, which the authors say affects the parent and grandparent groups.
 - Results come from one country, in people of Nordic ancestry. Heritability is a statistic for a population, not for any one person.
 - Several authors report honoraria, advisory roles or research support from MS drug companies. The full conflicts statement is in the paper.

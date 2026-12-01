@@ -11,7 +11,7 @@
 
 A reanalysis of the optical coherence tomography (OCT) scans from the phenytoin acute optic neuritis trial (NCT01451593), a double-blind, placebo-controlled phase 2 trial at two UK centres, London and Sheffield. People aged 18-60 with unilateral acute optic neuritis, seen within 14 days of onset, with visual acuity 6/9 or worse in the affected eye, were randomised 1:1 to oral phenytoin (4-6 mg/kg a day) or placebo for 3 months. Outcomes were measured at baseline and 6 months. The main outcome was macular ganglion cell-inner plexiform layer (mGCIPL) thickness in the affected eye. Visual evoked potentials (VEPs) and visual acuity were secondary measures.
 
-The paper reports 80 people randomised (39 phenytoin, 41 placebo). Table 1 gives baseline numbers of 37 phenytoin and 40 placebo.
+The paper reports 80 people randomised (39 phenytoin, 41 placebo). After three poor-quality macular scans were excluded, 77 remained, and Table 1 gives baseline numbers of 37 phenytoin and 40 placebo for those 77.
 
 ## What it found
 
@@ -28,7 +28,7 @@ The authors conclude that mGCIPL may be a more reliable marker of nerve loss tha
 
 - Same participants as the 2016 trial, so this is not separate evidence. It adds a second outcome measure from the same scans.
 - Small sample: the primary model uses 67 people. After the exclusions in the paper (one missing macular scan, three poor-quality scans and ten with no recordable VEP at 6 months), the numbers fall well short of the 80 randomised.
-- The paper's own numbers do not line up everywhere. It gives 80 randomised, but the 2016 abstract gives 86 randomised, and the paper says 81 were analysed in the original publication. Table 1 gives 37 and 40 at baseline, while the text gives 39 and 41. The paper does not explain these differences.
+- The paper's own numbers do not line up everywhere. It gives 80 randomised, but the 2016 abstract gives 86 randomised, and the paper says 81 were analysed in the original publication. The text gives 39 phenytoin and 41 placebo randomised. Table 1 gives 37 and 40 (77 in total), which are the counts left after the three poor-quality macular scans were excluded. The paper says those three were spread across both groups but does not give the split by group, so the Table 1 counts cannot be reconciled group by group from the paper alone.
 - The primary model adjusts for 6-month VEP latency and amplitude. Those are measured after treatment, so they could be affected by treatment. The paper reports a significant effect without them, but the main estimate still includes them.
 - The baseline visual acuity subgroup and threshold analysis is post hoc and exploratory. The paper says the result could inform future decisions about phenytoin if it becomes available for this use. That is the authors' view, and it is not a treatment recommendation.
 - Macular and peripapillary OCT were both measured by Spectralis, but the macular segmentation was checked and adjusted by one rater (S.K.), which the paper does not test for agreement.

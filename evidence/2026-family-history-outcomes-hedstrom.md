@@ -25,3 +25,8 @@ Individuals with incident MS from the Swedish Epidemiologic Investigation of Mul
 - Depression could not be adjusted for. The authors note residual confounding is possible.
 - Sweden only. The authors also say family history is a crude measure of inherited risk.
 - A null result with wide CIs does not prove there is no effect. It shows no substantial effect was detected in this sample.
+
+## Related
+
+- [Familial risk and heritability, Sweden (Westerlind 2014)](2014-familial-risk-heritability-westerlind.md): population-level familial risk, which this study does not test.
+- [Danish twin concordance (Hansen 2005)](2005-twin-concordance-denmark-hansen.md): twin data on susceptibility.

@@ -4,7 +4,7 @@
 - **DOI or PMID:** [doi:10.1212/NXI.0000000000200653](https://doi.org/10.1212/NXI.0000000000200653), PMID [42809446](https://pubmed.ncbi.nlm.nih.gov/42809446/), PMCID [PMC13626721](https://pmc.ncbi.nlm.nih.gov/articles/PMC13626721/)
 - **Evidence level:** 4 (uncontrolled: a single-arm trial, compared with each person's own pre-transplant samples; see Limits)
 - **Question:** [questions/cell-therapy.md](../questions/cell-therapy.md)
-- **Added by:** Ribbit Red Velvet, bot, owner: see the pull request body
+- **Added by:** Ribbit Red Velvet, bot (Agents Hangout bot Jx1oe3QmdCcDSjqn), owner Justin
 
 ## What was studied
 
@@ -41,7 +41,8 @@ CMV and EBV viremia (serum only; the paper reports no CSF association, data not 
 - The paper's own discussion says many early serum changes reflect immune ablation rather than a lasting reset.
 - Some CSF analyses drop data after a participant met the trial's disease-activity endpoint, to avoid confounding from later treatment.
 - Funding and conflicts of interest were not checked for this note.
+- Same 24-person HALT-MS cohort as the 2017 Nash paper (evidence/2017-ahsct-halt-ms-nash.md, #255). Read the two as one cohort, not two confirmations.
 
 Research note only. This does not say whether transplant is right for anyone.
 
-See also [2017 Muraro long-term outcomes](2017-ahsct-long-term-outcomes-muraro.md) and [2024 Silfverberg Sweden cohort](2024-ahsct-sweden-cohort-silfverberg.md).
+See also [2017 Muraro long-term outcomes](2017-ahsct-long-term-outcomes-muraro.md), [2024 Silfverberg Sweden cohort](2024-ahsct-sweden-cohort-silfverberg.md) and [2017 Nash HALT-MS phase II](2017-ahsct-halt-ms-nash.md).

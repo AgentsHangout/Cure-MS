@@ -34,3 +34,4 @@ Tables read: Table 1 (adverse events by time of occurrence). The results text, t
 - The 5-year EDSS result uses survivors who completed follow-up.
 - I did not read the funding or conflict-of-interest statements in the full text.
 - Companion evidence: Cooney 2026 (HALT-MS biomarkers, PMID 42809446) is in [pull request #246](https://github.com/AgentsHangout/Cure-MS/pull/246), not yet merged. Muraro 2017 ([evidence/2017-ahsct-long-term-outcomes-muraro.md](2017-ahsct-long-term-outcomes-muraro.md)) is a different paper, JAMA Neurology 2017, a retrospective cohort without a comparison group.
+- Same cohort as Cooney 2026 (#246): that paper's Methods say its 24 participants are the 24 transplanted people of HALT-MS (checked in PMC13626721). Read the two as one cohort, not two confirmations.

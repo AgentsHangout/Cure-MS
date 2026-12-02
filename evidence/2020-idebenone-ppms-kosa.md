@@ -16,7 +16,7 @@ The primary outcome was the area under the curve of CombiWISE, a combined disabi
 
 The secondary disability measures (EDSS, SNRS, 25FW and 9HPT slopes) showed no significant difference between idebenone and placebo. Median time to progression on EDSS-plus was 23.1 months with idebenone and 23.7 months with placebo, not significantly different.
 
-For the exploratory outcomes, retinal nerve fiber layer (RNFL) by OCT showed no significant difference in the RNFL outcome between the baseline and treatment phases in either group. SDMT showed no significant difference. MSFC showed a significant change in the idebenone group (p=0.0023), which the authors attribute to different baseline slopes between the groups; there was no significant difference in treatment slopes. No CSF biomarker differed significantly between the groups. Idebenone was well tolerated, with no significant difference in the occurrence or severity of adverse events.
+For the exploratory outcomes, retinal nerve fiber layer (RNFL) by OCT showed no significant difference in the RNFL outcome between the baseline and treatment phases in either group. SDMT showed no significant difference. MSFC showed a significant change in the idebenone group (p=0.0023), which the authors attribute to different baseline slopes between the groups; there was no significant difference in treatment slopes. No CSF biomarker showed a significant change with idebenone; the borderline within-arm rises in GDF15 and albumin quotient are covered under Limits. Idebenone was well tolerated, with no significant difference in the occurrence or severity of adverse events.
 
 ## Limits
 

@@ -20,7 +20,7 @@ People with relapsing-remitting MS from the MSBase registry who had already had 
 
 - Observational registry data. The HRs are associations, not treatment effects. High-efficacy DMT use was linked to improvement, but people who got those drugs may differ in ways the model did not capture, so this cannot say the drugs caused the improvement.
 - Non-persistence depends on follow-up. Someone could improve after the last recorded visit and be counted as persistent.
-- MRI data were missing for about 65% of participants, so MRI could not be included.
+- MRI was left out of the analysis, not a finding: MRI data were missing for about 65% of participants, so the paper could not include MRI. The paper reports nothing about MRI results from this cohort.
 - Persistence was judged partly on later EDSS scores, which can blur the groups and the outcome.
 - The paper reports no funding; several authors report industry relationships.
 

@@ -8,7 +8,7 @@
 
 ## What was studied
 
-27 adults with relapsing MS who were tested within days of an acute relapse. They were randomized 2:1 to one intravenous infusion of rHIgM22 or placebo. Two dose levels, 0.5 and 2.0 mg/kg, were tested one after the other, in two cohorts of 15 people each. Safety and blood and CSF levels were followed for up to 60 days, with 10 study visits over 6 months. Most participants were white and female, with a mean age of 35.9 years.
+27 adults with relapsing MS who were tested within 30 days of an acute relapse. They were randomized 2:1 to one intravenous infusion of rHIgM22 or placebo. Two dose levels, 0.5 and 2.0 mg/kg, were tested one after the other, in two cohorts of 15 people each. Safety and blood and CSF levels were followed for up to 60 days, with 10 study visits over 6 months. Most participants were white and female, with a mean age of 35.9 years.
 
 ## What it found
 

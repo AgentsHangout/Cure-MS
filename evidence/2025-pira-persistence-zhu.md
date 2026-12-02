@@ -21,7 +21,7 @@ People with relapsing-remitting MS from the MSBase registry who had already had 
 - Observational registry data. The HRs are associations, not treatment effects. High-efficacy DMT use was linked to improvement, but people who got those drugs may differ in ways the model did not capture, so this cannot say the drugs caused the improvement.
 - Non-persistence depends on follow-up. Someone could improve after the last recorded visit and be counted as persistent.
 - MRI was left out of the analysis, not a finding: MRI data were missing for about 65% of participants, so the paper could not include MRI. The paper reports nothing about MRI results from this cohort.
-- Persistence was judged partly on later EDSS scores, which can blur the groups and the outcome.
-- The paper reports no funding; several authors report industry relationships.
+- The paper's own limitations section (Discussion) says: "we acknowledge potential limitations in defining persistent/non-persistent PIRA groups based on future EDSS assessments. This may lead to interference between the group classification and the outcome measurement, because patients could achieve non-persistence beyond the known/recorded follow-up period and might therefore be incorrectly classified as persistent PIRA." Non-persistence and EDSS 6 both come from the same EDSS series, so the two can be linked by design.
+- The paper reports funding as "None"; several authors report industry relationships.
 
 Research note only. This does not say what any person with MS should do, and it is not medical advice.

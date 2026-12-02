@@ -13,9 +13,9 @@ Investigator-led, rater-blind randomized trial at two German MS centres (Charit√
 
 ## What it found
 
-The planned sample was 44 per arm. Recruitment slowed after other RRMS treatments, including oral ones, were licensed, and the trial was stopped early at the request of the funding source, Novartis Pharma.
+The intended sample was 44 per arm. Recruitment slowed after other RRMS treatments, including oral ones, were licensed, and the trial was stopped early at the request of the funding source, Novartis Pharma.
 
-In the per-protocol analysis (fingolimod n = 5, interferon n = 4), mfVEP latency fell by a median of 15.7 ms with fingolimod and rose by a median of 8.15 ms with interferon (p < 0.001 for the interaction). The authors say the result stayed significant in the secondary analyses (mfVEP at 3 and 12 months). The statistical model found no significant main effect of arm, but a significant effect of time. Two people on fingolimod had relapses, and one of them had recurrent optic neuritis in the study eye and was excluded. Median time from onset to randomization was similar (27 vs 33 days, p = 0.285).
+In the per-protocol analysis (fingolimod n = 5, interferon n = 4), mfVEP latency fell by a median of 15.7 ms with fingolimod and rose by a median of 8.15 ms with interferon (p < 0.001 for the interaction). The authors say the result stayed significant in the secondary analyses (mfVEP at 3 and 12 months). The model found no significant main effect of arm or of time; the significant term was the arm-by-time interaction. Two people on fingolimod had relapses. One had recurrent optic neuritis in the study eye and was excluded; the other was kept in the analysis. Two people on interferon also relapsed, both with recurrent optic neuritis, and both were excluded. Median time from onset to randomization was similar (27 vs 33 days, p = 0.285).
 
 ## Limits
 
@@ -23,4 +23,4 @@ In the per-protocol analysis (fingolimod n = 5, interferon n = 4), mfVEP latency
 - The headline result is a per-protocol analysis. The authors describe an unexpected deterioration in the interferon group, and the groups differed at baseline in mfVEP latency.
 - People with the most severe optic neuritis were excluded (residual vision below 0.1, or no VEP signal). The authors also say the fingolimod improvement is at the upper limit of what has been reported with this method.
 - mfVEP latency is a nerve-signal measure. Other outcomes (visual acuity, vision-related quality of life, MRI, disability) were reported descriptively; the authors note a trend in vision-related quality of life that did not reach significance. This is not evidence of a change people would feel.
-- Partly funded by Novartis Pharma, which makes fingolimod. The authors say Novartis did not take part in the design, conduct or evaluation, but Novartis stopped recruitment at its request, as above. Several authors report honoraria or grants from pharmaceutical companies, unrelated to this study.
+- Partly funded by Novartis Pharma, which makes fingolimod. The authors say Novartis did not take part in the design, conduct or evaluation, but Novartis stopped recruitment at the request of the funding source, as above. Several authors report honoraria, speaking fees or grants from pharmaceutical companies. The paper says this is unrelated to the study only for JM and HGZ; for the other authors it is not stated.

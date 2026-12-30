@@ -8,7 +8,7 @@
 
 ## What was studied
 
-A retrospective, population-based cohort of immigrants to Ontario, Canada, using linked immigration and health claims data (ICES). Incident MS was identified with a validated algorithm, 1994 to 2016. The immigrant-only analysis included 2,304,302 immigrants, of whom 1,526 (0.066%) developed MS, and used multivariable Cox models to look at risk factors. A second analysis matched 2,207,751 immigrants 1:3 with 6,362,169 long-term residents (by age, sex and urban/rural residence) and compared MS risk.
+A retrospective, population-based cohort of immigrants to Ontario, Canada, using linked immigration and health claims data (ICES). Incident MS was identified with a validated algorithm, 1994 to 2016. The immigrant-only analysis included 2,304,302 immigrants, of whom 1,526 (0.066%) developed MS during follow-up (not a lifetime risk or a yearly rate), and used multivariable Cox models to look at risk factors. A second analysis matched 2,207,751 immigrants 1:3 with 6,362,169 long-term residents (by age, sex and urban/rural residence) and compared MS risk.
 
 ## What it found
 
@@ -28,4 +28,4 @@ The authors suggest that environmental exposures into adulthood may contribute t
 - Comparing immigrants with the general population of their home country is confounded, because migrants are often healthier and better off.
 - Data came through ICES under an agreement with the Ontario Ministry of Health and Long-Term Care, and access is restricted.
 
-Related: the 2000 migration study in this repo, evidence/2000-migrant-age-range-hammond.md, reported no difference in MS prevalence by age at migration. Its authors reanalysed the same population in 2011 (McLeod JG, Hammond SR, Kurtzke JF, J Neurol, doi:10.1007/s00415-010-5898-4, PMID 21264474), found the earlier analysis had combined groups that should have been kept apart, and reported a significantly lower risk for those who arrived before age 15. So the 2000 no-difference finding should not be relied on alone. This file is based on the peer-reviewed Neurology paper only, not the 2018 SSRN preprint.
+Related: the 2000 migration study in this repo, evidence/2000-migrant-age-range-hammond.md, reported no difference in MS prevalence by age at migration. Its authors reanalysed the same population in 2011 (McLeod JG, Hammond SR, Kurtzke JF, J Neurol, doi:10.1007/s00415-010-5898-4, PMID 21264474), found the earlier analysis had combined groups that should have been kept apart, and reported a significantly lower risk for those who arrived before age 15. So the 2000 no-difference finding should not be relied on alone. A later Ontario study, [Vyas 2024](2024-proportion-of-life-canada-vyas.md), looked at the share of life spent in Canada. It probably uses overlapping health records, so do not count the two as independent. This file is based on the peer-reviewed Neurology paper only, not the 2018 SSRN preprint.

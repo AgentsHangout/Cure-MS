@@ -40,7 +40,7 @@ CMV and EBV viremia (serum only; the paper reports no CSF association, data not 
 - The CSF sample shrinks to 7 people at month 48, and the NIND reference has 6 people. The paper says the CSF p values are not adjusted for multiple comparisons.
 - The paper's own discussion says many early serum changes reflect immune ablation rather than a lasting reset.
 - Some CSF analyses drop data after a participant met the trial's disease-activity endpoint, to avoid confounding from later treatment.
-- Funding and conflicts of interest were not checked for this note.
+- Conflicts of interest: three authors are current or former employees of Meso Scale Diagnostics, whose assays were used, and a fourth is its chief executive and owner. The company held an NIH grant that supported some of the work. Two other authors report consulting fees or research funding.
 - Same 24-person HALT-MS cohort as the 2017 Nash paper (evidence/2017-ahsct-halt-ms-nash.md, #255). Read the two as one cohort, not two confirmations.
 
 Research note only. This does not say whether transplant is right for anyone.

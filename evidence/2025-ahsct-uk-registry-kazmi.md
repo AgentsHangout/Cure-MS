@@ -12,9 +12,9 @@ A retrospective analysis of 364 people with MS who had autologous haematopoietic
 
 ## What it found
 
-- Transplant-related deaths within 100 days: 1.4% (5 of 364). All five had advanced disability (median EDSS 6.5).
+- Transplant-related deaths within 100 days: 1.4% (5 of 364). All five had advanced disability (median EDSS 6.5). The paper's definition includes deaths after conditioning starts but before the cells are reinfused, and two of the five were in that window (Table 4).
 - Epstein-Barr virus (EBV) reactivation was reported in 75.9% of people with EBV results (235 of 311).
-- EDSS progression-free survival was 83.5% at 2 years and 62.4% at 5 years (full text: 62%, 95% CI 55% to 69%).
+- EDSS progression-free survival was 83.5% at 2 years and 62.4% at 5 years (full text: 62%, 95% CI 55% to 69%). These are time-to-event estimates from the 271 people who could be assessed for EDSS progression, not a share of all 364.
 - Within the cohort, progression-free survival was higher in people with relapsing-remitting MS than in those with PPMS (PPMS vs RRMS HR 2.07, reported as significant). Progression-free survival was reported as better with an anti-thymocyte globulin (ATG) dose of 6.0 mg/kg or less than with higher doses (HR 2.52, from the PFS-from-day-90 table). Among people with PPMS, 46% had no EDSS progression at 5 years.
 - Neutrophil engraftment was reached in 99% (361 of 364).
 
@@ -23,6 +23,7 @@ A retrospective analysis of 364 people with MS who had autologous haematopoietic
 - This is a single-group retrospective analysis. There is no control group and no comparator drug arm, so it cannot show whether aHSCT works or how it compares with other treatments. The authors say so themselves.
 - The within-cohort comparisons (by MS type, ATG dose and EBV) are observational and unadjusted for many factors. They are not evidence that a given dose or MS type causes a difference.
 - Data come from 14 centres that chose to submit, and transplant eligibility was decided case by case, so the people treated may not match people with MS in general.
-- Median follow-up and the number of people with full follow-up are not summarised here; the progression-free survival figures come with wide confidence intervals in the lower-disability and PPMS groups.
+- Median follow-up was 3 years 9 months (range 1 month to 11 years 9 months), so fewer people contribute to the 5-year figures. The confidence intervals are wide in the lower-disability and PPMS groups.
+- The paper's tables do not agree on transplant-related deaths: the text and Table 4 give five, but the follow-up status row in Table 3 lists four. The 1.4% here is the authors' figure and matches five.
 - No funding statement is in the PMC full-text record, so funding is not stated here. Conflicts of interest are in the PMC full text: Paolo A. Muraro reports consulting fees to Cellerys, unrelated to this study; John A. Snowden reports advisory boards for Vertex, Jazz, Medac and BMS, unrelated to this study. Several authors are from the BSBMTCT, which runs the registry.
 - All numbers come from the abstract and the PubMed Central full text. The DOI and PMID were checked against PubMed and Crossref (DOI, title, journal, 207(3) 977-991 and first author all match).

@@ -22,6 +22,10 @@ This is a biomarker signal, not proven clinical benefit. The paper does not show
 
 ## Limits
 
+- The result was not robust to a carryover effect. In a secondary model that assumed clemastine keeps working after the switch to placebo, the difference was no longer significant (geometric mean 6.54 pg/mL in 67 samples vs 6.91 pg/mL in 59 samples, p = 0.094).
+- The p values were not adjusted for multiple testing. The authors say the comparisons were prespecified.
+- The 53 and 73 are counts of samples, not of separate people. This is the same trial as the ReBUILD file linked below, so the two are not independent confirmations.
+- This does not carry over to progressive MS. See the open-label [TRAP-MS clemastine arm](2025-clemastine-trap-ms-kocot.md), which raised a safety concern there.
 - Post hoc and small: 34 people, from a 50-person trial, and not every ReBUILD participant had samples.
 - The trial's main outcome was VEP latency. NfL was measured on the trial's samples afterward.
 - Everyone had relapsing MS with no recent activity or progression, so the result may not apply to other forms of MS.
